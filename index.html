@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Personal Website</title>
+
+<style>
+/* ===== GENERAL STYLES ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+    color: #003366;
+    line-height: 1.6;
+}
+
+/* ===== NAVIGATION ===== */
+nav {
+    background: #0056b3;
+    padding: 15px;
+    position: sticky;
+    top: 0;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    flex-wrap: wrap;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+}
+
+/* ===== SECTIONS ===== */
+section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+h1, h2 {
+    margin-bottom: 20px;
+}
+
+.home {
+    background: #e6f0ff;
+    padding: 80px 20px;
+}
+
+.skills ul {
+    list-style: none;
+}
+
+.skills li {
+    margin: 10px 0;
+    font-weight: bold;
+}
+
+/* ===== PROJECT CARDS ===== */
+.projects-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.project-card {
+    background: #478294;
+    color:white;
+    border: 1px solid #cce0ff;
+    border-radius: 10px;
+    padding: 20px;
+    width: 280px;
+}
+
+.project-card a {
+    display: inline-block;
+    margin-top: 10px;
+    color: #020d11;
+    text-decoration: none;
+    font-weight: bold;
+    transition:color 0.25s ease;
+}
+
+.project-card a:hover {
+    text-decoration: underline;
+    color:red; 
+}
+
+/* ===== CONTACT ===== */
+.contact a {
+    display: block;
+    margin: 10px 0;
+    color: #0056b3;
+    text-decoration: none;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background: #0056b3;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- ===== NAVIGATION ===== -->
+<nav>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- ===== HOME ===== -->
+<section id="home" class="home">
+    <h1>MACHARIA-MAKER</h1>
+    <h2>Beginner Web Developer</h2>
+    <p>Welcome to my personal website! I am learning web development and building my skills step by step.</p>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        I am a Computer Science student passionate about technology and web development.
+        I enjoy learning how websites are built and improving my coding skills every day.
+        My goal is to become a professional software developer and build useful applications.
+    </p>
+</section>
+
+<!-- ===== SKILLS ===== -->
+<section id="skills" class="skills">
+    <h2>Skills</h2>
+    <p>I have successfully learned the fundamentals of HTML and now understand how to build and structure complete webpages from scratch. I can confidently use elements like headings, paragraphs, links, images, forms, and lists to create clean, organized, and meaningful content. Learning HTML has given me a deeper understanding of how websites work behind the scenes and has built a strong foundation for my journey in web development. I am excited to take on many more projects, challenge myself with new ideas, and continue growing my skills in CSS and JavaScript as I work toward becoming a professional developer.<br>Here is a break down some of the languages and things i can work with easily and effectively </p>
+    <ul>
+        <li>1.HTML </li>
+        <li>2.CSS </li>
+        <li>3.JavaScript (Learning)</li>
+        <li>4.Python(Lerning)</li>
+        <li>5.Git & GitHub</li>
+
+    </ul>
+</section>
+
+<!-- ===== PROJECTS ===== -->
+<section id="projects">
+    <h2>Projects</h2>
+    <div class="projects-container">
+        
+        <div class="project-card">
+            <h3>Personal Website</h3>
+            <p>A simple personal website built using HTML CSS and JavaScript.</p>
+            <a href="#">View Project</a>
+        </div>
+
+        <div class="project-card">
+            <h3>Counter program</h3>
+            <p>A simple counter that allows users to increment and decrement a number.</p>
+            <a href="#">View Project</a>
+        </div>
+
+        <div class="project-card">
+            <h3>Random Number Generator</h3>
+            <p>A simple random number generator built using HTML, CSS, and JavaScript.</p>
+            <a href="#">View Project</a>
+        </div>
+
+    </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <a href="mailto:alexnmacharia011@gmail.com">alexnmacharia011@gmail.com</a>
+    <a href="http://instagram.com/d.t.n.mach_aria" target="_blank">Instagram @d.t.n.mach_aria</a>
+    <a href="https://github.com/macharia-maker/introduction" target="_blank">GitHub Profile</a>
+    <a href="#">LinkedIn Profile</a>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+    <p>© 2026 Macharia Alex Njoroge | Beginner Web Developer</p>
+</footer>
+
+<!-- ===== JAVASCRIPT ===== -->
+<script>
+// Smooth scrolling effect
+document.querySelectorAll('nav a').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href'))
+            .scrollIntoView({ behavior: 'smooth' });
+    });
+});
+</script>
+
+</body>
+</html>
